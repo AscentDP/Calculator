@@ -1,0 +1,123 @@
+.calculatorWrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  animation: appearance 0.3s ease-out;
+
+  .calculatorContent {
+    height: 100vh;
+    width: 100%;
+    background: #202020;
+    padding: 1vw;
+    display: flex;
+
+    .calculatorSection {
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+
+      .upperButtons {
+        display: flex;
+        align-items: center;
+        gap: 2vw;
+        margin-bottom: 15px;
+        color: #fff;
+        position: relative;
+
+        .functionButton {
+          width: fit-content;
+          background-color: transparent;
+          font-size: 1vw;
+          font-weight: 500;
+          padding: 0.5vw;
+          border-radius: 0.5vw;
+          display: flex;
+          align-items: center;
+          gap: 1vw;
+          cursor: pointer;
+          transition: all 0.3s;
+
+          .upperButtonIcon {
+            width: 1vw;
+          }
+
+          &:hover {
+            background-color: #535353;
+          }
+
+          &.functionButtonActive {
+            opacity: 0.8;
+          }
+        }
+      }
+
+      .buttonsGrid {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        grid-template-rows: repeat(7, 1fr);
+        gap: 0.4vw;
+        flex: 1;
+        min-height: 0;
+
+        .calcButton {
+          width: 100%;
+          height: 100%;
+          font-size: 1.5vw;
+          color: #fff;
+          border: none;
+          border-radius: 0.25vw;
+          background: #323232c4;
+          cursor: pointer;
+          transition: all 0.2s;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+
+          &:hover {
+            background: #535353;
+            scale: 102%;
+          }
+
+          .deleteIcon {
+            width: 3vw;
+          }
+
+          .powerNumber {
+            font-weight: 500;
+            color: #fff;
+            position: relative;
+
+            .superscript {
+              font-size: 0.7em;
+              position: absolute;
+              top: 0;
+            }
+          }
+        }
+      }
+    }
+  }
+
+  .active {
+    background-color: #79e3eb !important;
+    color: #335457 !important;
+
+    &:hover {
+      background: #79e4ebd7 !important;
+    }
+  }
+}
+
+@keyframes appearance {
+  0% {
+    transform: translateY(1vw);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}

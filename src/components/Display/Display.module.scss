@@ -1,0 +1,29 @@
+.formulaDisplay {
+  background: #202020;
+  height: 4vw;
+  padding: 1vw;
+  text-align: right;
+  font-size: 5vw;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  flex-shrink: 0;
+
+  .fullFormula {
+    font-size: 2vw;
+    color: #535353;
+  }
+}
+
+.display {
+  background: #202020;
+  text-align: right;
+  font-size: 5vw;
+  padding: 1vw;
+  flex-shrink: 0;
+  margin-bottom: 1vw;
+
+  .formula {
+    font-size: 5vw;
+    color: white;
+  }
+}

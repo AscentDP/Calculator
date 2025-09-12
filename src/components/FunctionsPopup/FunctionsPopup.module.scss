@@ -1,0 +1,39 @@
+.popup {
+  position: absolute;
+  left: 0;
+  top: 2.5vw;
+  background: #464646;
+  border-radius: 8px;
+  padding: 0.3vw;
+  min-width: 200px;
+  z-index: 1000;
+  animation: appearance 0.3s ease;
+
+  .popupContent {
+    .popupFuncGrid,
+    .popupTrigGrid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-template-rows: repeat(2, 1fr);
+      gap: 0.3vw;
+
+      .popupButton {
+        font-size: 1.2vw;
+        padding: 0.5vw 1vw;
+        border: none;
+        border-radius: 0.3vw;
+        background-color: #535353;
+        cursor: pointer;
+        transition: background-color 0.2s;
+
+        &:hover {
+          background-color: #5353537a;
+        }
+      }
+    }
+
+    .popupFuncGrid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+}

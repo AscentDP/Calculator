@@ -1,0 +1,80 @@
+.historySection {
+  width: 13vw;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  justify-content: space-between;
+  padding: 1vw 0 1vw 1.563vw;
+
+  .historyList {
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+
+    .emptyHistory {
+      text-align: center;
+      color: #b6b6b6;
+      padding: 2.083vw 1.042vw;
+
+      p {
+        font-size: 0.729vw;
+      }
+    }
+
+    .historyItem {
+      width: 100%;
+      border-radius: 0.521vw;
+      padding: 0.781vw;
+      margin-bottom: 0.521vw;
+      border-left: 0.104vw solid #b6b6b6;
+      transition: all 0.1s;
+
+      &:hover {
+        border-left: 0.208vw solid #78dbe2;
+      }
+
+      .historyFormula {
+        font-size: 0.729vw;
+        color: #696969;
+        font-weight: 500;
+        margin-bottom: 0.26vw;
+      }
+
+      .historyResult {
+        font-size: 0.833vw;
+        color: #b6b6b6;
+        font-weight: 600;
+        margin-bottom: 0.26vw;
+      }
+
+      .historyTime {
+        font-size: 0.625vw;
+        color: #696969;
+        text-align: right;
+      }
+    }
+  }
+
+  .clearHistoryButton {
+    width: fit-content;
+    height: auto;
+    background: #ff4757;
+    color: white;
+    border: none;
+    padding: 0.417vw 0.834vw;
+    border-radius: 0.417vw;
+    cursor: pointer;
+    font-size: 0.625vw;
+    margin-top: 2.9vw;
+
+    &:hover {
+      background: #ff6b81;
+    }
+  }
+}
+
+@media (max-width: 760px) {
+  .historySection {
+    display: none;
+  }
+}

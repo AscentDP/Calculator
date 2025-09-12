@@ -1,0 +1,47 @@
+@import "./styles/reset.scss";
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 100vh;
+  height: 100%;
+}
+
+.app {
+  display: flex;
+  min-height: 100vh;
+  background-color: #202020;
+}
+
+.mainContent {
+  flex: 1;
+  min-height: 100vh;
+  animation: appearance 0.5s ease-out;
+}
+
+::-webkit-scrollbar {
+  width: 0px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: #303030;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #333;
+  border-radius: 40px;
+}
+
+@keyframes appearance {
+  0% {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,109 @@
+.converterWrapper {
+  width: 100%;
+  height: 100vh;
+  padding: 0.5vw;
+  animation: appearance 0.3s ease-out;
+
+  .converterContent {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+
+    .numPadBlock {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      justify-content: center;
+      align-items: flex-end;
+
+      .numRow {
+        height: 100%;
+        display: grid;
+        gap: 10px;
+      }
+
+      .row2cols {
+        grid-template-columns: repeat(2, 1fr);
+        justify-self: end; // Выравниваем строки с 2 кнопками по правому краю
+        margin-left: auto; // Прижимаем к правому краю
+      }
+
+      .row3cols {
+        grid-template-columns: repeat(3, 1fr);
+        justify-self: end; // Выравниваем строки с 3 кнопками по правому краю
+        margin-left: auto; // Прижимаем к правому краю
+      }
+
+      .numButton {
+        width: 14vw;
+        height: 100%;
+        background-color: #323232c4;
+        color: white;
+        font-size: 2vw;
+        transition: all 0.3s ease;
+
+        &:hover {
+          background: #535353;
+          scale: 102%;
+        }
+      }
+
+      .controlButton {
+        background-color: #79e3eb !important;
+        color: #335457 !important;
+
+        &:hover {
+          background: #79e4ebd7 !important;
+        }
+      }
+    }
+
+    .DataContent {
+      height: 100%;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: start;
+      justify-content: center;
+      gap: 15vw;
+      padding: 1.5vw;
+
+      .unitBlock {
+        .unitDisplay {
+          display: flex;
+          align-items: center;
+          gap: 0.5vw;
+          color: white;
+          font-size: 3vw;
+
+          .symbol {
+            font-size: 2vw;
+          }
+        }
+
+        .unitSelect {
+          font-size: 1vw;
+          color: white;
+
+          option {
+            color: black;
+          }
+        }
+      }
+    }
+  }
+}
+
+@keyframes appearance {
+  0% {
+    transform: translateY(1vw);
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}
